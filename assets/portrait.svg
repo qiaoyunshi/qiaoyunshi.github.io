@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none">
+  <rect width="320" height="400" fill="#F3EFE6"/>
+  <circle cx="255" cy="72" r="46" fill="#EBF0EC"/>
+  <path d="M0 328C58 292 128 286 196 308C248 325 288 320 320 300V400H0V328Z" fill="#E3EAE4"/>
+  <circle cx="160" cy="156" r="48" fill="#4F6F5B" fill-opacity="0.18" stroke="#4F6F5B" stroke-width="2.5"/>
+  <path d="M84 318C92 258 122 228 160 228C198 228 228 258 236 318" fill="#4F6F5B" fill-opacity="0.14" stroke="#4F6F5B" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="160" y="366" text-anchor="middle" fill="#7A817C" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" letter-spacing="1.5">QIAOYUN SHI</text>
+</svg>
