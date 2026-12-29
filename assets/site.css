@@ -583,6 +583,111 @@ main {
   color: var(--accent);
 }
 
+/* Research Focus Grid */
+.focus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.focus-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.focus-index {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+}
+
+.focus-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.focus-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+/* Collaborators Grid */
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.collab-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 15px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  transition: border-color var(--transition);
+}
+
+.collab-card:hover {
+  border-color: var(--accent);
+}
+
+.collab-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.collab-meta {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+/* Contact Banner */
+.contact-banner {
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.contact-banner h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.contact-banner p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-secondary);
+}
+
+.contact-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* Footer */
 .site-footer {
   padding: 28px 0 48px;
@@ -636,8 +741,14 @@ main {
     text-align: left;
   }
 
-  .card-grid {
+  .card-grid,
+  .focus-grid,
+  .collab-grid {
     grid-template-columns: 1fr;
+  }
+
+  .contact-banner {
+    padding: 22px 20px;
   }
 
   .timeline-item {
